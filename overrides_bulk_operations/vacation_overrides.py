@@ -7,7 +7,7 @@ import pagerduty
 
 def find_shifts(session, vacationing_user, start, end, schedule_ids):
     """Find all on-call shifts on the specified schedules 
-    between `since` and `until`"""
+    between `start` and `end`"""
     params = {"since": start, "until": end}
     shifts = {} # Looks like: {(start, end): schedule_id}
     get_schedule = lambda sid: session.rget('/schedules/'+sid, params=params)
@@ -73,7 +73,7 @@ def create_overrides():
             }}
         )
         if not create_response.ok:
-            message = "HTTP error: %d"%e.response.status_code
+            message = "HTTP error: %d"%create_response.status_code
             print("Error creating override; "+message)
             continue
         print("Success.")

@@ -88,7 +88,7 @@ if __name__ == '__main__':
     sys.stdout.write(role_type+": "+str(total)+"\n")
      
       
-# This script will take a comma separated list of roles as a command line argument and fetches all the users in an account that match one of 
+# This script will take a comma separated list of roles as a command line argument and fetches all the users in an account that match one of the 
 # roles provided in the list. Roles will be fetched in the order that they are provided in the command line argument. Running with -v flag will 
 # show which role is being retrieved and then list the members who match it. After retrieving all the members for a given role, a tally will be 
 # shown for how many users have that role. 

@@ -32,7 +32,7 @@ def get_team_members(team_id, team_name, session, comma_separated):
 
 
 if __name__ == '__main__':
-    ap = argparse.ArgumentParser(description="Retrieves team roles for"
+    ap = argparse.ArgumentParser(description="Retrieves team roles for "
         "users in a PagerDuty account")
     ap.add_argument('-k', '--api-key', required=True, help="REST API key")
     ap.add_argument('-c', '--comma-separated', required=False, default=False, action='store_true', help="Format output separated by commas")

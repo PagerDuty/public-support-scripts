@@ -63,7 +63,7 @@ def main():
         api = pagerduty.RestApiV2Client(args.api_key)
 
         if 'teams' not in api.rget('/abilities'):
-            logging.error("This account doesn't have the \"teams\" \ ability! "\
+            logging.error("This account doesn't have the \"teams\" ability! "\
                 "Why are you even running this script?"
             )
             return
