@@ -19,7 +19,7 @@ def remove_all_future_maintenance_windows(args):
             continue
         try:
             session.delete(mw['self'])
-        except Error as e:
+        except pagerduty.Error as e:
             message = "API Error: %s"%e
             if e.response is not None:
                 message += " HTTP %d: %s"%(e.response.status_code,
